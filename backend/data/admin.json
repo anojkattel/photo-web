@@ -1,0 +1,10 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Administrator",
+    "email": "admin@admin.com",
+    "passwordHash": "$2b$10$ipQfhaaeT9uRu2dgFm1nouzGqX9vGSb2mcaflZxny49khzS5lh63K",
+    "role": "admin",
+    "isActive": true
+  }
+]

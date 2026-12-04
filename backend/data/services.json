@@ -1,0 +1,1577 @@
+{
+  "header": {
+    "eyebrow": "What We Offer",
+    "title": "Photography Services For Every Story.",
+    "description": "From unforgettable weddings to professional portraits and corporate events, we turn your most important moments into timeless photographs.",
+    "buttonText": "Book a Session",
+    "buttonLink": "/contact",
+    "imageURL": "/uploads/services/1795878703231-695666021.jpeg"
+  },
+  "introduction": {
+    "eyebrow": "Our Expertise",
+    "title": "Creating Memories, One Frame at a Time.",
+    "description": "Every occasion deserves to be remembered beautifully. Discover our photography services, designed to capture emotions, tell stories, and preserve life's most meaningful moments."
+  },
+  "highlights": [
+    {
+      "id": "01",
+      "title": "Creative Approach",
+      "description": "Unique photography concepts designed around your story."
+    },
+    {
+      "id": "02",
+      "title": "Professional Quality",
+      "description": "Carefully captured and professionally edited photographs."
+    },
+    {
+      "id": "03",
+      "title": "Personal Experience",
+      "description": "A friendly and personalized experience from planning to delivery."
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Wedding Day Photography",
+      "category": "Wedding",
+      "price": "From $499",
+      "duration": "Full-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional wedding day photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for wedding day, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": false
+    },
+    {
+      "id": "2",
+      "title": "Intimate Wedding Photography",
+      "category": "Wedding",
+      "price": "From $299",
+      "duration": "Up to 4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional intimate wedding photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for intimate wedding, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "3",
+      "title": "Destination Wedding Photography",
+      "category": "Wedding",
+      "price": "From $1299",
+      "duration": "Full-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional destination wedding photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for destination wedding, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": false
+    },
+    {
+      "id": "4",
+      "title": "Traditional Wedding Photography",
+      "category": "Wedding",
+      "price": "From $599",
+      "duration": "Full-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional traditional wedding photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for traditional wedding, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "5",
+      "title": "Candid Wedding Photography",
+      "category": "Wedding",
+      "price": "From $699",
+      "duration": "Full-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional candid wedding photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for candid wedding, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "6",
+      "title": "Wedding Ceremony Photography",
+      "category": "Wedding",
+      "price": "From $249",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional wedding ceremony photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for wedding ceremony, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "7",
+      "title": "Wedding Reception Photography",
+      "category": "Wedding",
+      "price": "From $299",
+      "duration": "3–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional wedding reception photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for wedding reception, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "8",
+      "title": "Wedding Details Photography",
+      "category": "Wedding",
+      "price": "From $199",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional wedding details photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for wedding details, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "9",
+      "title": "Pre-Wedding Couple Session",
+      "category": "Wedding",
+      "price": "From $299",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional pre-wedding couple session that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for pre-wedding couple, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "10",
+      "title": "Engagement Photography",
+      "category": "Wedding",
+      "price": "From $199",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional engagement photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for engagement, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Planning consultation",
+        "Candid and posed coverage",
+        "Key detail photographs",
+        "Professionally edited images",
+        "Private online gallery",
+        "High-resolution digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "11",
+      "title": "Anniversary Photography",
+      "category": "Celebration",
+      "price": "From $149",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional anniversary photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for anniversary, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "12",
+      "title": "Birthday Party Photography",
+      "category": "Celebration",
+      "price": "From $149",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional birthday party photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for birthday party, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "13",
+      "title": "Children’s Birthday Photography",
+      "category": "Celebration",
+      "price": "From $179",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional children’s birthday photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for children’s birthday, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "14",
+      "title": "Milestone Birthday Photography",
+      "category": "Celebration",
+      "price": "From $199",
+      "duration": "3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional milestone birthday photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for milestone birthday, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "15",
+      "title": "Graduation Celebration Photography",
+      "category": "Celebration",
+      "price": "From $129",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional graduation celebration photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for graduation celebration, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "16",
+      "title": "Baby Shower Photography",
+      "category": "Celebration",
+      "price": "From $179",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional baby shower photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for baby shower, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "17",
+      "title": "Bridal Shower Photography",
+      "category": "Celebration",
+      "price": "From $179",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional bridal shower photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for bridal shower, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "18",
+      "title": "Family Reunion Photography",
+      "category": "Celebration",
+      "price": "From $249",
+      "duration": "3–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional family reunion photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for family reunion, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "19",
+      "title": "Private Party Photography",
+      "category": "Celebration",
+      "price": "From $199",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional private party photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for private party, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "20",
+      "title": "Holiday Celebration Photography",
+      "category": "Celebration",
+      "price": "From $199",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional holiday celebration photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for holiday celebration, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event detail coverage",
+        "Candid guest moments",
+        "Group and family portraits",
+        "Edited digital photographs",
+        "Online photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "21",
+      "title": "Family Portrait Session",
+      "category": "Portrait",
+      "price": "From $129",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional family portrait session that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for family portrait, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "22",
+      "title": "Newborn Photography",
+      "category": "Portrait",
+      "price": "From $199",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional newborn photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for newborn, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "23",
+      "title": "Maternity Photography",
+      "category": "Portrait",
+      "price": "From $179",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional maternity photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for maternity, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "24",
+      "title": "Couple Portrait Session",
+      "category": "Portrait",
+      "price": "From $149",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional couple portrait session that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for couple portrait, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "25",
+      "title": "Individual Portrait Session",
+      "category": "Portrait",
+      "price": "From $99",
+      "duration": "1 hour",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional individual portrait session that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for individual portrait, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "26",
+      "title": "Professional Headshots",
+      "category": "Portrait",
+      "price": "From $99",
+      "duration": "45–60 minutes",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional professional headshots that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for professional headshots, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "27",
+      "title": "Personal Branding Portraits",
+      "category": "Portrait",
+      "price": "From $199",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional personal branding portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for personal branding portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "28",
+      "title": "Senior Portrait Session",
+      "category": "Portrait",
+      "price": "From $149",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional senior portrait session that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for senior portrait, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "29",
+      "title": "Pet and Owner Portraits",
+      "category": "Portrait",
+      "price": "From $129",
+      "duration": "1 hour",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional pet and owner portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for pet and owner portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "30",
+      "title": "Generational Family Portraits",
+      "category": "Portrait",
+      "price": "From $199",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional generational family portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for generational family portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "31",
+      "title": "Corporate Event Photography",
+      "category": "Events",
+      "price": "From $299",
+      "duration": "3–5 hours",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional corporate event photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for corporate event, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "32",
+      "title": "Conference Photography",
+      "category": "Events",
+      "price": "From $399",
+      "duration": "Half-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional conference photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for conference, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "33",
+      "title": "Product Launch Photography",
+      "category": "Events",
+      "price": "From $349",
+      "duration": "3–5 hours",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional product launch photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for product launch, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "34",
+      "title": "Award Ceremony Photography",
+      "category": "Events",
+      "price": "From $299",
+      "duration": "3–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional award ceremony photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for award ceremony, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "35",
+      "title": "Networking Event Photography",
+      "category": "Events",
+      "price": "From $249",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional networking event photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for networking event, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "36",
+      "title": "Company Anniversary Photography",
+      "category": "Events",
+      "price": "From $299",
+      "duration": "3–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional company anniversary photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for company anniversary, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "37",
+      "title": "Team-Building Event Photography",
+      "category": "Events",
+      "price": "From $249",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional team-building event photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for team-building event, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "38",
+      "title": "Trade Show Photography",
+      "category": "Events",
+      "price": "From $349",
+      "duration": "Half-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional trade show photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for trade show, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "39",
+      "title": "Panel Discussion Photography",
+      "category": "Events",
+      "price": "From $199",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional panel discussion photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for panel discussion, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "40",
+      "title": "Nonprofit Fundraiser Photography",
+      "category": "Events",
+      "price": "From $249",
+      "duration": "3–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional nonprofit fundraiser photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for nonprofit fundraiser, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Event preparation coverage",
+        "Key moments and attendee photographs",
+        "Venue and detail images",
+        "Professional editing",
+        "Organized digital delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "41",
+      "title": "Fashion Editorial Photography",
+      "category": "Creative",
+      "price": "From $349",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional fashion editorial photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for fashion editorial, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "42",
+      "title": "Model Portfolio Photography",
+      "category": "Creative",
+      "price": "From $249",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional model portfolio photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for model portfolio, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "43",
+      "title": "Lookbook Photography",
+      "category": "Creative",
+      "price": "From $399",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional lookbook photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for lookbook, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "44",
+      "title": "Fashion Campaign Photography",
+      "category": "Creative",
+      "price": "From $599",
+      "duration": "Full-day session",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional fashion campaign photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for fashion campaign, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "45",
+      "title": "Beauty Editorial Photography",
+      "category": "Creative",
+      "price": "From $299",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional beauty editorial photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for beauty editorial, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "46",
+      "title": "Creative Concept Portraits",
+      "category": "Creative",
+      "price": "From $249",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional creative concept portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for creative concept portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "47",
+      "title": "Dance Photography",
+      "category": "Creative",
+      "price": "From $199",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional dance photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for dance, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "48",
+      "title": "Theatre and Performance Photography",
+      "category": "Creative",
+      "price": "From $299",
+      "duration": "3–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional theatre and performance photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for theatre and performance, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "49",
+      "title": "Musician Press Kit Photography",
+      "category": "Creative",
+      "price": "From $249",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional musician press kit photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for musician press kit, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "50",
+      "title": "Artistic Fine-Art Portraits",
+      "category": "Creative",
+      "price": "From $299",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional artistic fine-art portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for artistic fine-art portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "51",
+      "title": "E-commerce Product Photography",
+      "category": "Commercial",
+      "price": "From $179",
+      "duration": "Based on product quantity",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional e-commerce product photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for e-commerce product, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "52",
+      "title": "Jewelry Product Photography",
+      "category": "Commercial",
+      "price": "From $249",
+      "duration": "Based on product quantity",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional jewelry product photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for jewelry product, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "53",
+      "title": "Food and Beverage Photography",
+      "category": "Commercial",
+      "price": "From $249",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional food and beverage photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for food and beverage, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "54",
+      "title": "Restaurant Menu Photography",
+      "category": "Commercial",
+      "price": "From $299",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional restaurant menu photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for restaurant menu, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "55",
+      "title": "Real Estate Interior Photography",
+      "category": "Commercial",
+      "price": "From $199",
+      "duration": "Per property",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional real estate interior photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for real estate interior, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "56",
+      "title": "Architecture Photography",
+      "category": "Commercial",
+      "price": "From $299",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional architecture photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for architecture, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "57",
+      "title": "Hotel and Hospitality Photography",
+      "category": "Commercial",
+      "price": "From $399",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional hotel and hospitality photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for hotel and hospitality, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "58",
+      "title": "Automotive Photography",
+      "category": "Commercial",
+      "price": "From $299",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional automotive photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for automotive, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "59",
+      "title": "Packaging Photography",
+      "category": "Commercial",
+      "price": "From $199",
+      "duration": "Based on product quantity",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional packaging photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for packaging, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "60",
+      "title": "Commercial Lifestyle Photography",
+      "category": "Commercial",
+      "price": "From $399",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional commercial lifestyle photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for commercial lifestyle, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "61",
+      "title": "Travel and Destination Photography",
+      "category": "Travel",
+      "price": "From $399",
+      "duration": "Half-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional travel and destination photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for travel and destination, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "62",
+      "title": "Adventure Photography",
+      "category": "Travel",
+      "price": "From $299",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional adventure photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for adventure, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "63",
+      "title": "Landscape Photography Session",
+      "category": "Travel",
+      "price": "From $199",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional landscape photography session that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for landscape, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "64",
+      "title": "Cultural Festival Photography",
+      "category": "Travel",
+      "price": "From $299",
+      "duration": "3–5 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional cultural festival photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for cultural festival, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "65",
+      "title": "Travel Couple Photography",
+      "category": "Travel",
+      "price": "From $249",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional travel couple photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for travel couple, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "66",
+      "title": "Tourism Campaign Photography",
+      "category": "Travel",
+      "price": "From $599",
+      "duration": "Full-day session",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional tourism campaign photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for tourism campaign, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "67",
+      "title": "Outdoor Lifestyle Photography",
+      "category": "Travel",
+      "price": "From $249",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional outdoor lifestyle photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for outdoor lifestyle, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and timing consultation",
+        "Story-focused photography",
+        "Natural and candid moments",
+        "Professional editing",
+        "Digital photo delivery"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "68",
+      "title": "Nature and Wildlife Photography",
+      "category": "Nature",
+      "price": "From $299",
+      "duration": "2–4 hours",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional nature and wildlife photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for nature and wildlife, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "69",
+      "title": "Landscape and Scenic Photography",
+      "category": "Nature",
+      "price": "From $199",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional landscape and scenic photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for landscape and scenic, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "70",
+      "title": "Botanical Garden Photography",
+      "category": "Nature",
+      "price": "From $149",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional botanical garden photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for botanical garden, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "71",
+      "title": "Seasonal Nature Portraits",
+      "category": "Nature",
+      "price": "From $179",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional seasonal nature portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for seasonal nature portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "72",
+      "title": "Outdoor Family Photography",
+      "category": "Nature",
+      "price": "From $149",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional outdoor family photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for outdoor family, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "73",
+      "title": "Sunrise or Sunset Photography",
+      "category": "Nature",
+      "price": "From $199",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional sunrise or sunset photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for sunrise or sunset, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "74",
+      "title": "Engagement in Nature Photography",
+      "category": "Nature",
+      "price": "From $249",
+      "duration": "2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional engagement in nature photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for engagement in nature, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Location and light planning",
+        "Outdoor photography session",
+        "Careful composition",
+        "Professional editing",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "75",
+      "title": "Pet Portrait Photography",
+      "category": "Portrait",
+      "price": "From $99",
+      "duration": "1 hour",
+      "imageURL": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional pet portrait photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for pet portrait, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "76",
+      "title": "Lifestyle Newborn at Home",
+      "category": "Portrait",
+      "price": "From $249",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional lifestyle newborn at home that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for lifestyle newborn at home, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "77",
+      "title": "Personal Milestone Portraits",
+      "category": "Portrait",
+      "price": "From $149",
+      "duration": "1–2 hours",
+      "imageURL": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional personal milestone portraits that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for personal milestone portraits, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Session planning",
+        "Studio or outdoor options",
+        "Guided posing and natural expressions",
+        "Professional retouching",
+        "High-resolution digital images"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "78",
+      "title": "Small Business Brand Photography",
+      "category": "Commercial",
+      "price": "From $299",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional small business brand photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for small business brand, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "79",
+      "title": "Social Media Content Photography",
+      "category": "Commercial",
+      "price": "From $249",
+      "duration": "2–3 hours",
+      "imageURL": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional social media content photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for social media content, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "80",
+      "title": "Corporate Headshot Day",
+      "category": "Commercial",
+      "price": "From $499",
+      "duration": "Half-day coverage",
+      "imageURL": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional corporate headshot day that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for corporate headshot day, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Project briefing",
+        "Styling and composition planning",
+        "Professional lighting setup",
+        "Image retouching",
+        "Web-ready and high-resolution files"
+      ],
+      "isPublic": true
+    },
+    {
+      "id": "81",
+      "title": "Editorial Storytelling Photography",
+      "category": "Creative",
+      "price": "From $399",
+      "duration": "Half-day session",
+      "imageURL": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=90",
+      "shortDescription": "Professional editorial storytelling photography that captures meaningful details and authentic moments.",
+      "description": "Create a thoughtful visual collection for editorial storytelling, with photography tailored to the occasion, setting, and people involved. We plan the session around your needs and deliver carefully edited photographs that are ready to share and preserve.",
+      "features": [
+        "Creative concept planning",
+        "Lighting and composition setup",
+        "Guided direction during the shoot",
+        "Professional retouching",
+        "High-resolution final images"
+      ],
+      "isPublic": true
+    }
+  ],
+  "process": [
+    {
+      "id": "01",
+      "title": "Get in Touch",
+      "description": "Tell us about your event, photography needs, and ideas."
+    },
+    {
+      "id": "02",
+      "title": "Plan Your Session",
+      "description": "We discuss the location, schedule, style, and package."
+    },
+    {
+      "id": "03",
+      "title": "Capture Moments",
+      "description": "Our photographers capture your special moments creatively."
+    },
+    {
+      "id": "04",
+      "title": "Receive Photos",
+      "description": "Get your professionally edited photographs digitally."
+    }
+  ],
+  "packages": [
+    {
+      "id": "essential",
+      "name": "Essential",
+      "price": "$149",
+      "description": "Perfect for small occasions and portraits.",
+      "isPublic": true,
+      "features": [
+        "Up to 2 hours coverage",
+        "One photographer",
+        "50 edited photographs",
+        "Digital delivery"
+      ]
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "price": "$349",
+      "description": "Great for celebrations and special events.",
+      "isPublic": true,
+      "popular": true,
+      "features": [
+        "Up to 5 hours coverage",
+        "One professional photographer",
+        "150 edited photographs",
+        "Private online gallery",
+        "Priority photo delivery"
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "price": "$699",
+      "description": "For larger events and full-day celebrations.",
+      "isPublic": true,
+      "features": [
+        "Up to 8 hours coverage",
+        "Two photographers",
+        "300 edited photographs",
+        "Private online gallery",
+        "Premium editing",
+        "Customized photography plan"
+      ]
+    }
+  ],
+  "footer": {
+    "eyebrow": "Let's Create Something Beautiful",
+    "title": "Your Story Deserves to Be Captured.",
+    "description": "Have an upcoming wedding, birthday, family gathering, or business event? Let's discuss your photography requirements.",
+    "buttonText": "Contact Us Today",
+    "buttonLink": "/contact",
+    "imageURL": ""
+  }
+}

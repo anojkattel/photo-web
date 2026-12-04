@@ -1,0 +1,74 @@
+[
+  {
+    "id": "MSG-1001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "phone": "+977 9812345678",
+    "subject": "Wedding Photography Inquiry",
+    "message": "Hello LensStudio, I am planning my wedding next month and would like to know more about your wedding photography packages. Could you please share your availability and pricing details? I would also love to see some examples of your previous wedding work.",
+    "service": "Wedding Photography",
+    "date": "2026-11-11T10:30:00",
+    "read": false,
+    "archived": false
+  },
+  {
+    "id": "MSG-1002",
+    "name": "Priya Thapa",
+    "email": "priya.thapa@example.com",
+    "phone": "+977 9823456789",
+    "subject": "Birthday Event Photography",
+    "message": "Hi, I would like to book a photographer for my daughter's birthday celebration. The event will be held in Kathmandu with approximately 50 guests. Please let me know your available packages.",
+    "service": "Birthday Photography",
+    "date": "2026-11-10T14:15:00",
+    "read": false,
+    "archived": false
+  },
+  {
+    "id": "MSG-1003",
+    "name": "Rohan Karki",
+    "email": "rohan.karki@example.com",
+    "phone": "+977 9834567890",
+    "subject": "Portrait Session Availability",
+    "message": "I am interested in booking a professional portrait session. Do you offer outdoor portrait sessions during golden hour? Please share the details.",
+    "service": "Portrait Photography",
+    "date": "2026-11-09T09:45:00",
+    "read": false,
+    "archived": false
+  },
+  {
+    "id": "MSG-1004",
+    "name": "Sita Adhikari",
+    "email": "sita.adhikari@example.com",
+    "phone": "+977 9845678901",
+    "subject": "Thank You for Your Service",
+    "message": "Thank you for capturing our family moments so beautifully. We really appreciate your team's professionalism and the quality of the photographs.",
+    "service": "Family Photography",
+    "date": "2026-11-08T16:20:00",
+    "read": false,
+    "archived": false
+  },
+  {
+    "id": "MSG-1005",
+    "name": "Bibek Gurung",
+    "email": "bibek.gurung@example.com",
+    "phone": "+977 9856789012",
+    "subject": "Corporate Photography Request",
+    "message": "Our company is organizing an annual gathering next month. We need professional event photography coverage. Please send us your corporate photography packages and quotation.",
+    "service": "Corporate Photography",
+    "date": "2026-11-07T11:00:00",
+    "read": false,
+    "archived": false
+  },
+  {
+    "id": "MSG-1006",
+    "name": "Nisha Rai",
+    "email": "nisha.rai@example.com",
+    "phone": "+977 9867890123",
+    "subject": "Pre-Wedding Photoshoot",
+    "message": "We are looking for a beautiful outdoor location for our pre-wedding photoshoot. Do you have any location recommendations around Kathmandu Valley?",
+    "service": "Pre-Wedding Photography",
+    "date": "2026-11-06T13:10:00",
+    "read": false,
+    "archived": false
+  }
+]

@@ -1,0 +1,10 @@
+export const ABOUT_SERVICE = 'ABOUT_SERVICE';
+export const HOME_SERVICE = 'HOME_SERVICE';
+export const GALLERY_SERVICE = 'GALLERY_SERVICE';
+export const UTILITY_SERVICE = 'UTILITY_SERVICE';
+export const FAQ_SERVICE = 'FAQ_SERVICE';
+export const EVENTS_SERVICE = 'EVENTS_SERVICE';
+export const SERVICE_SERVICE = 'SERVICE_SERVICE';
+export const CONTACT_SERVICE = 'CONTACT_SERVICE';
+export const MESSAGE_SERVICE = 'MESSAGE_SERVICE';
+export const Book_Service = 'Book_Service';

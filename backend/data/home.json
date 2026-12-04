@@ -1,0 +1,91 @@
+{
+  "header": {
+    "eyebrow": "Welcome to LensStudio this is tes` mmmm",
+    "title": "Capturing Moments, Creating Memories. this is test",
+    "description": "We turn your precious moments into timeless photographs through creativity, passion, and professional photography. test",
+    "imageURL": "/uploads/home/1795706521882-433023731.jpeg",
+    "buttonText": "Explore Our Work",
+    "buttonLink": "/gallery",
+    "secondaryButtonText": "Book a Sessiont",
+    "secondaryButtonLink": "/contact"
+  },
+  "introduction": {
+    "eyebrow": "Our Introduction fdff",
+    "title": "Every Picture Tells a Beautiful Storyfgfg",
+    "description": "At LensStudio, we believe photography is more than capturing images. It is about preserving emotions, celebrating connections, and creating memories that last forever.ghg",
+    "imageURL": "/uploads/home/1795095850673-828505801.jpeg",
+    "buttonText": "Discover Our Story",
+    "buttonLink": "/about"
+  },
+  "statistics": [
+    {
+      "id": "1",
+      "title": "8+",
+      "description": "Years of Experience"
+    },
+    {
+      "id": "2",
+      "title": "450+",
+      "description": "Happy Clients"
+    },
+    {
+      "id": "3",
+      "title": "1.2K+",
+      "description": "Photoshoots Completed"
+    },
+    {
+      "id": "4",
+      "title": "25+",
+      "description": "Awards Won"
+    }
+  ],
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Professional Photography Services",
+    "description": "From weddings and portraits to special events and commercial photography, we capture every occasion with creativity and attention to detail.",
+    "buttonText": "Explore Services",
+    "buttonLink": "/services"
+  },
+  "gallery": {
+    "eyebrow": "Our Portfolio",
+    "title": "Stories Captured Through Our Lens",
+    "description": "Explore our collection of beautiful photographs showcasing genuine emotions, unforgettable moments, and artistic perspectives.",
+    "buttonText": "View Gallery",
+    "buttonLink": "/gallery"
+  },
+  "whyChooseUs": {
+    "eyebrow": "Why LensStudio",
+    "title": "Why Choose Our Photography Studio?",
+    "description": "We combine professional expertise, creative vision, and personal attention to deliver photographs that exceed expectations.f",
+    "features": [
+      {
+        "id": "1",
+        "title": "Professional Expertise",
+        "description": "Experienced photographers with a passion for capturing exceptional moments.f"
+      },
+      {
+        "id": "2",
+        "title": "Creative Excellence",
+        "description": "Unique photographic styles and artistic approaches for every occasion.f"
+      },
+      {
+        "id": "3",
+        "title": "Premium Quality",
+        "description": "Professional equipment, careful editing, and attention to every detail.f"
+      },
+      {
+        "id": "4",
+        "title": "Customer Satisfaction",
+        "description": "Personalized photography experiences focused on your expectations and happiness.ff"
+      }
+    ]
+  },
+  "callToAction": {
+    "eyebrow": "Let's Work Together",
+    "title": "Ready to Capture Your Special Moments?f",
+    "description": "Let us turn your beautiful moments into timeless memories. Get in touch with our team and book your photography session today.f",
+    "imageURL": "/uploads/home/1794905938191-885912253.jpeg",
+    "buttonText": "Contact Us Today",
+    "buttonLink": "/contact"
+  }
+}

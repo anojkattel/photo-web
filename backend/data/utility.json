@@ -1,0 +1,22 @@
+{
+  "Categories": [
+    "Wedding",
+    "Portrait",
+    "Nature",
+    "Fashion",
+    "Events",
+    "Travel",
+    "Product"
+  ],
+  "Events": ["Wedding", "Birthday", "Anniversary", "Family", "Corporate"],
+  "FAQCategories": [
+    "Photography",
+    "Booking",
+    "Packages & Pricing",
+    "Payment",
+    "Photos & Delivery",
+    "Events",
+    "Website & Account",
+    "Other"
+  ]
+}

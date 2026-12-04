@@ -1,0 +1,514 @@
+{
+  "title": "Our Photography Gallery",
+  "subTitle": "Moments Captured Forever",
+  "description": "Explore our collection of beautiful photographs capturing weddings, portraits, nature, fashion, events, travel, and product photography.",
+  "photoGallerys": [
+    {
+      "id": "gallery-001",
+      "title": "Elegant Wedding Moments",
+      "description": "Beautiful moments captured during a wedding celebration",
+      "category": "Wedding",
+      "imageURL": "/uploads/gallery/1796036360076-264645028.jpeg",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-10-15"
+    },
+    {
+      "id": "gallery-002",
+      "title": "Golden Hour Portrait",
+      "description": "A warm portrait captured in the soft light of golden hour.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio002/900/700",
+      "featured": false,
+      "published": false,
+      "createdAt": "2026-10-16"
+    },
+    {
+      "id": "gallery-003",
+      "title": "Mountain Landscape",
+      "description": "A peaceful mountain landscape surrounded by natural beauty.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio003/900/700",
+      "featured": false,
+      "published": false,
+      "createdAt": "2026-10-17"
+    },
+    {
+      "id": "gallery-004",
+      "title": "Fashion Editorial",
+      "description": "A creative editorial portrait highlighting modern fashion.",
+      "category": "Fashion",
+      "imageURL": "https://picsum.photos/seed/lensstudio004/900/700",
+      "featured": true,
+      "published": false,
+      "createdAt": "2026-10-18"
+    },
+    {
+      "id": "gallery-005",
+      "title": "Birthday Celebration",
+      "description": "Joyful moments from a colorful birthday celebration. fffg",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio005/900/700",
+      "featured": true,
+      "published": false,
+      "createdAt": "2026-10-19"
+    },
+    {
+      "id": "gallery-006",
+      "title": "Travel Memories",
+      "description": "Memorable scenes captured while exploring a beautiful destination.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio006/900/700",
+      "featured": false,
+      "published": false,
+      "createdAt": "2026-10-20"
+    },
+    {
+      "id": "gallery-007",
+      "title": "Minimal Product Study",
+      "description": "A clean product photograph with simple styling and soft light.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio007/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-10-21"
+    },
+    {
+      "id": "gallery-008",
+      "title": "A Moment Together",
+      "description": "A candid couple portrait celebrating connection and affection.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio008/900/700",
+      "featured": true,
+      "published": false,
+      "createdAt": "2026-10-22"
+    },
+    {
+      "id": "gallery-009",
+      "title": "Quiet Forest",
+      "description": "A tranquil forest scene filled with rich natural textures.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio009/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-10-23"
+    },
+    {
+      "id": "gallery-010",
+      "title": "Studio Portrait",
+      "description": "A timeless studio portrait with balanced light and composition.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio010/900/700",
+      "featured": false,
+      "published": false,
+      "createdAt": "2026-10-24"
+    },
+    {
+      "id": "gallery-011",
+      "title": "Classic Bridal Details",
+      "description": "An elegant collection of bridal details and wedding preparations.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio011/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-10-25"
+    },
+    {
+      "id": "gallery-012",
+      "title": "Autumn Road Trip",
+      "description": "A scenic road trip through colorful autumn landscapes.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio012/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-10-26"
+    },
+    {
+      "id": "gallery-013",
+      "title": "Modern Street Style",
+      "description": "A fashion portrait featuring contemporary street style.",
+      "category": "Fashion",
+      "imageURL": "https://picsum.photos/seed/lensstudio013/900/700",
+      "featured": false,
+      "published": false,
+      "createdAt": "2026-10-27"
+    },
+    {
+      "id": "gallery-014",
+      "title": "Celebration in Bloom",
+      "description": "A lively event scene decorated with flowers and warm colors.",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio014/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-10-28"
+    },
+    {
+      "id": "gallery-015",
+      "title": "Luxury Watch Detail",
+      "description": "A detailed product photograph emphasizing design and craftsmanship.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio015/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-10-29"
+    },
+    {
+      "id": "gallery-016",
+      "title": "Mountain Sunrise",
+      "description": "Early morning light illuminating a dramatic mountain range.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio016/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-10-30"
+    },
+    {
+      "id": "gallery-017",
+      "title": "Wedding Reception",
+      "description": "A joyful reception filled with heartfelt speeches and celebration.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio017/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-10-31"
+    },
+    {
+      "id": "gallery-018",
+      "title": "Natural Light Portrait",
+      "description": "A relaxed portrait made with soft window light.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio018/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-01"
+    },
+    {
+      "id": "gallery-019",
+      "title": "Runway Inspiration",
+      "description": "A bold fashion photograph inspired by runway styling.",
+      "category": "Fashion",
+      "imageURL": "https://picsum.photos/seed/lensstudio019/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-02"
+    },
+    {
+      "id": "gallery-020",
+      "title": "Family Gathering",
+      "description": "A candid collection of smiles and memories from a family gathering.",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio020/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-03"
+    },
+    {
+      "id": "gallery-021",
+      "title": "Coastal Escape",
+      "description": "A peaceful coastal view captured during a weekend escape.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio021/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-04"
+    },
+    {
+      "id": "gallery-022",
+      "title": "Artisan Coffee",
+      "description": "A styled product image showcasing a freshly prepared coffee.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio022/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-05"
+    },
+    {
+      "id": "gallery-023",
+      "title": "Lakeside Reflections",
+      "description": "A serene lake reflecting the surrounding hills and sky.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio023/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "gallery-024",
+      "title": "Wedding First Dance",
+      "description": "An intimate moment captured during a couple's first dance.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio024/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-07"
+    },
+    {
+      "id": "gallery-025",
+      "title": "Portrait in the City",
+      "description": "A modern city portrait with an urban background.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio025/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-08"
+    },
+    {
+      "id": "gallery-026",
+      "title": "Evening Celebration",
+      "description": "A festive evening filled with lights, music, and laughter.",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio026/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-09"
+    },
+    {
+      "id": "gallery-027",
+      "title": "Desert Journey",
+      "description": "A travel photograph capturing the open landscape of a desert.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio027/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-10"
+    },
+    {
+      "id": "gallery-028",
+      "title": "Handcrafted Ceramics",
+      "description": "A product study highlighting the texture of handcrafted ceramics.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio028/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-11"
+    },
+    {
+      "id": "gallery-029",
+      "title": "Wildflower Meadow",
+      "description": "A colorful meadow filled with wildflowers in natural light.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio029/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-12"
+    },
+    {
+      "id": "gallery-030",
+      "title": "Bridal Portrait",
+      "description": "A graceful bridal portrait captured before the ceremony.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio030/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-13"
+    },
+    {
+      "id": "gallery-031",
+      "title": "Creative Headshot",
+      "description": "A polished professional headshot with a simple backdrop.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio031/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-14"
+    },
+    {
+      "id": "gallery-032",
+      "title": "Fashion in Motion",
+      "description": "A dynamic fashion image capturing movement and expression.",
+      "category": "Fashion",
+      "imageURL": "https://picsum.photos/seed/lensstudio032/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-15"
+    },
+    {
+      "id": "gallery-033",
+      "title": "Anniversary Dinner",
+      "description": "A romantic anniversary dinner photographed in warm light.",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio033/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-16"
+    },
+    {
+      "id": "gallery-034",
+      "title": "Old Town Streets",
+      "description": "A travel scene documenting the character of an old town.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio034/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-17"
+    },
+    {
+      "id": "gallery-035",
+      "title": "Skincare Product Study",
+      "description": "A clean product composition with soft tones and balanced lighting.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio035/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": "gallery-036",
+      "title": "Misty Forest Trail",
+      "description": "A quiet forest trail disappearing into the morning mist.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio036/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-19"
+    },
+    {
+      "id": "gallery-037",
+      "title": "Wedding Ceremony Details",
+      "description": "A collection of meaningful details from a wedding ceremony.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio037/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "gallery-038",
+      "title": "Creative Studio Session",
+      "description": "A creative portrait session using expressive poses and studio lighting.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio038/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-21"
+    },
+    {
+      "id": "gallery-039",
+      "title": "Contemporary Fashion",
+      "description": "A contemporary fashion photograph with a clean editorial look.",
+      "category": "Fashion",
+      "imageURL": "https://picsum.photos/seed/lensstudio039/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-22"
+    },
+    {
+      "id": "gallery-040",
+      "title": "Community Celebration",
+      "description": "A candid event photograph capturing a community celebration.",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio040/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-23"
+    },
+    {
+      "id": "gallery-041",
+      "title": "Hillside Getaway",
+      "description": "A scenic travel photograph from a peaceful hillside destination.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio041/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-24"
+    },
+    {
+      "id": "gallery-042",
+      "title": "Modern Home Decor",
+      "description": "A styled product photograph featuring modern home decor.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio042/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-25"
+    },
+    {
+      "id": "gallery-043",
+      "title": "Sunlit Garden",
+      "description": "A garden scene photographed in gentle afternoon sunlight.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio043/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "gallery-044",
+      "title": "Wedding Couple Portrait",
+      "description": "A romantic portrait of a couple celebrating their wedding day.",
+      "category": "Wedding",
+      "imageURL": "https://picsum.photos/seed/lensstudio044/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-27"
+    },
+    {
+      "id": "gallery-045",
+      "title": "Black and White Portrait",
+      "description": "A timeless monochrome portrait focused on expression and contrast.",
+      "category": "Portrait",
+      "imageURL": "https://picsum.photos/seed/lensstudio045/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": "gallery-046",
+      "title": "Evening Fashion Editorial",
+      "description": "An evening fashion editorial with dramatic styling and light.",
+      "category": "Fashion",
+      "imageURL": "https://picsum.photos/seed/lensstudio046/900/700",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "gallery-047",
+      "title": "Graduation Day",
+      "description": "A collection of proud and joyful graduation day moments.",
+      "category": "Events",
+      "imageURL": "https://picsum.photos/seed/lensstudio047/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "gallery-048",
+      "title": "Historic City Walk",
+      "description": "A travel photograph exploring the architecture of a historic city.",
+      "category": "Travel",
+      "imageURL": "https://picsum.photos/seed/lensstudio048/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "gallery-049",
+      "title": "Premium Product Display",
+      "description": "A premium product display with carefully arranged lighting and props.",
+      "category": "Product",
+      "imageURL": "https://picsum.photos/seed/lensstudio049/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "gallery-050",
+      "title": "River Valley View",
+      "description": "A wide landscape photograph of a peaceful river valley.",
+      "category": "Nature",
+      "imageURL": "https://picsum.photos/seed/lensstudio050/900/700",
+      "featured": false,
+      "published": true,
+      "createdAt": "2026-11-29"
+    }
+  ],
+  "footer": {
+    "buttonLink": "/contact",
+    "buttonText": "Book a Session",
+    "descrption": "Every photograph tells a story. Let us help you capture your most meaningful moments.",
+    "subTitle": "Your Story, Our Lens",
+    "title": "Let's Create Something Beautiful"
+  }
+}

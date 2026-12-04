@@ -1,0 +1,78 @@
+{
+  "id": "1",
+  "title": "We Capture Stories That Last Forever.",
+  "subTitle": "More than photography, we create timeless memories that tell your unique story.",
+  "imageURL": "/uploads/about/1794906289006-39259038.jpeg",
+  "storyTitle": "Our Story",
+  "storyDescription": "LensStudio was founded with a simple passion: capturing meaningful moments and turning them into beautiful memories. What started as a love for photography has grown into a creative studio dedicated to telling stories through images.\nFrom intimate celebrations to grand events, our team believes every moment deserves to be remembered. We combine creativity, professional equipment, and attention to detail to deliver photographs that you will treasure for a lifetime.",
+  "mission": "Our mission is to capture authentic emotions and meaningful moments through creative, professional, and timeless photography.",
+  "vision": "Our vision is to become a trusted photography studio known for creativity, quality, and unforgettable visual storytelling.",
+  "buttonText": "Get In Touch",
+  "buttonLink": "/contact",
+  "yearsOfExperiance": "5+",
+  "stats": [
+    {
+      "id": "1",
+      "description": "500+",
+      "title": "Happy Clients"
+    },
+    {
+      "id": "2",
+      "description": "800+",
+      "title": "Events Captured"
+    },
+    {
+      "id": "3",
+      "description": "5+",
+      "title": "Years Experience"
+    },
+    {
+      "id": "4",
+      "description": "50K+",
+      "title": "Photos Delivered"
+    }
+  ],
+  "values": [
+    {
+      "id": "1",
+      "title": "Creativity Jef",
+      "description": "We bring fresh ideas and artistic perspectives to every photography project."
+    },
+    {
+      "id": "2",
+      "title": "Passion",
+      "description": "Photography is more than our profession. It is what inspires us every day."
+    },
+    {
+      "id": "3",
+      "title": "Quality",
+      "description": "We focus on every detail to deliver professional and beautiful results."
+    },
+    {
+      "id": "4",
+      "title": "Trust",
+      "description": "We build lasting relationships through honesty, reliability, and care."
+    },
+    {
+      "id": "7e2301dd-8cc4-4443-bf4e-aeb7f72ba769",
+      "title": "test1",
+      "description": "test1"
+    },
+    {
+      "id": "b1a9e612-db5f-4e0a-91fa-dfafbd025e1c",
+      "title": "test2",
+      "description": "test2"
+    },
+    {
+      "id": "3ca022b7-037f-4d48-b97f-ba4a8dbe6ecf",
+      "title": "test4",
+      "description": "tes4"
+    },
+    {
+      "id": "249fb223-b7d2-4460-b3d4-60c4d24b0d21",
+      "title": "test5",
+      "description": "test5"
+    }
+  ],
+  "updatedAt": "2026-11-14T03:27:00.000Z"
+}

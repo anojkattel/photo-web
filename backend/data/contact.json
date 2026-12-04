@@ -1,0 +1,103 @@
+{
+  "studioName": "LensStudio Photography",
+  "tagline": "Capturing moments, creating memories",
+  "address": "Double Bay,\nAustralia\n",
+  "mapUrl": "https://www.google.com/maps/place/Double+Bay+NSW+2028,+Australia/@-33.8790428,151.2327957,15z/data=!3m1!4b1!4m15!1m8!3m7!1s0x6b129838f39a743f:0x3017d681632a850!2sSydney+NSW,+Australia!3b1!8m2!3d-33.8622503!4d151.207684!16zL20vMDZ5NTc!3m5!1s0x6b12addc14006f53:0x5017d681632b4d0!8m2!3d-33.8784421!4d151.2421453!16zL20vMDRoeTF3?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D",
+  "website": "https://www.lensstudio.com",
+  "phones": [
+    "+977-9800000000",
+    "+977-9811111111"
+  ],
+  "emails": [
+    "hello@lensstudio.com",
+    "bookings@lensstudio.com"
+  ],
+  "whatsapp": "+9779800000000",
+  "businessHours": [
+    {
+      "day": "Monday",
+      "open": "09:00",
+      "close": "18:00",
+      "closed": true
+    },
+    {
+      "day": "Tuesday",
+      "open": "09:00",
+      "close": "18:00",
+      "closed": false
+    },
+    {
+      "day": "Wednesday",
+      "open": "09:00",
+      "close": "18:00",
+      "closed": false
+    },
+    {
+      "day": "Thursday",
+      "open": "09:00",
+      "close": "18:00",
+      "closed": false
+    },
+    {
+      "day": "Friday",
+      "open": "09:00",
+      "close": "18:00",
+      "closed": false
+    },
+    {
+      "day": "Saturday",
+      "open": "10:00",
+      "close": "16:00",
+      "closed": false
+    },
+    {
+      "day": "Sunday",
+      "open": "01:00",
+      "close": "18:00",
+      "closed": false
+    }
+  ],
+  "socialLinks": [
+    {
+      "socialMediaName": "Instagram",
+      "url": "https://www.instagram.com/lensstudio",
+      "username": "@lensstudio",
+      "icon": "instagram"
+    },
+    {
+      "socialMediaName": "Facebook",
+      "url": "https://www.facebook.com/lensstudio",
+      "username": "LensStudio Photography",
+      "icon": "facebook"
+    },
+    {
+      "socialMediaName": "YouTube",
+      "url": "https://www.youtube.com/@lensstudio",
+      "username": "@lensstudio",
+      "icon": "youtube"
+    },
+    {
+      "socialMediaName": "TikTok",
+      "url": "https://www.tiktok.com/@lensstudio",
+      "username": "@lensstudio",
+      "icon": "tiktok"
+    },
+    {
+      "socialMediaName": "LinkedIn",
+      "url": "https://www.linkedin.com/@test",
+      "username": "@test",
+      "icon": "linkedin"
+    }
+  ],
+  "services": [
+    "Wedding Photography",
+    "Portrait Photography",
+    "Event Photography",
+    "Commercial Photography"
+  ],
+  "contactFormEnabled": true,
+  "introTitle": "Let's Create Something Beautiful",
+  "introDescription": "Have a project in mind or a special moment to capture? Tell us about it. We'd love to hear your ideas and help bring them to life.",
+  "responseTime": "We usually respond within 1–2 business days.",
+  "appointmentDescription": "Studio visits and photography consultations are available by appointment. Contact us to arrange a time."
+}
